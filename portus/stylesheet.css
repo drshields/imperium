@@ -1,0 +1,38 @@
+.nd-dock {
+    spacing: 4px;
+    padding: 6px;
+    background-color: rgba(16, 16, 20, 0.72);
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.nd-dock-item {
+    padding: 6px;
+    border-radius: 12px;
+}
+
+.nd-dock-item:hover,
+.nd-dock-item:focus {
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+.nd-dock-item-content {
+    spacing: 5px;
+}
+
+.nd-dock-dot {
+    width: 4px;
+    height: 4px;
+    border-radius: 2px;
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+.nd-dock-separator {
+    width: 1px;
+    margin: 4px 2px;
+    background-color: rgba(255, 255, 255, 0.18);
+}
+
+.nd-show-apps-icon {
+    color: rgba(255, 255, 255, 0.92);
+}

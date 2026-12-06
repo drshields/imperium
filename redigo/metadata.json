@@ -1,0 +1,8 @@
+{
+  "uuid": "redigo@perituslabs",
+  "name": "Redigo",
+  "description": "One window-control set: minimize, maximize, and close, using the theme’s line icons on decorations the shell can restyle. Imperium suite, Peritus Labs.",
+  "shell-version": ["51", "52"],
+  "version": 1,
+  "settings-schema": "org.gnome.shell.extensions.redigo"
+}

@@ -1,0 +1,10 @@
+# compiled gsettings schemas are build artifacts, never commit them
+schemas/gschemas.compiled
+*.gschemas.compiled
+
+# release artifacts
+*.tar.gz
+*.sha256
+
+# leftovers
+imperium-prep/

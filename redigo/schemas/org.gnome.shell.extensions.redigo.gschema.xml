@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.redigo"
+          path="/org/gnome/shell/extensions/redigo/">
+    <key name="middle-click-titlebar" type="s">
+      <choices>
+        <choice value="toggle-shade"/>
+        <choice value="toggle-maximize"/>
+        <choice value="maximize"/>
+        <choice value="maximize-horizontally"/>
+        <choice value="maximize-vertically"/>
+        <choice value="minimize"/>
+        <choice value="none"/>
+        <choice value="lower"/>
+        <choice value="menu"/>
+      </choices>
+      <default>'minimize'</default>
+      <summary>Middle-click on titlebar action</summary>
+    </key>
+    <key name="clear-window-menu-keybinding" type="b">
+      <default>true</default>
+      <summary>Clear the activate-window-menu (Alt+Space) keybinding</summary>
+    </key>
+    <key name="restore-on-disable" type="b">
+      <default>true</default>
+      <summary>Restore previous values when the extension is disabled</summary>
+    </key>
+  </schema>
+</schemalist>

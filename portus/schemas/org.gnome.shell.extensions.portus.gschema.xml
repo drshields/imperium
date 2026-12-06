@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.portus" path="/org/gnome/shell/extensions/portus/">
+    <key name="icon-size" type="i">
+      <default>40</default>
+      <summary>Icon size</summary>
+      <description>Icon size in pixels.</description>
+    </key>
+    <key name="bottom-margin" type="i">
+      <default>10</default>
+      <summary>Bottom margin</summary>
+      <description>Space between the dock and the bottom of the screen, in pixels.</description>
+    </key>
+    <key name="corner-radius" type="i">
+      <default>18</default>
+      <summary>Corner radius</summary>
+      <description>Corner radius of the dock pill, in pixels.</description>
+    </key>
+  </schema>
+</schemalist>

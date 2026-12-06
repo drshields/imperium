@@ -1,0 +1,8 @@
+{
+    "uuid": "portus@perituslabs",
+    "name": "Portus",
+    "description": "A minimal dock: favorites plus running apps, always visible at the bottom. Drag favorites across each other to rearrange.",
+    "shell-version": ["51", "52"],
+    "version": 3,
+    "settings-schema": "org.gnome.shell.extensions.portus"
+}
